@@ -1,0 +1,11 @@
+/dist/
+*.exe
+*.dll
+*.log
+*.tsv
+*.csv
+*.xls
+*.xlsx
+*.lock
+*.tmp
+*.bak
